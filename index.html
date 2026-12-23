@@ -1,1 +1,69 @@
-viyanflix
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ViyanFlix</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#101010;color:white;font-family:Arial}
+header{padding:22px 5%;display:flex;justify-content:space-between;align-items:center;background:#080808}
+.logo{font-size:30px;font-weight:bold;color:#e50914}
+nav{color:#ddd;font-size:15px}
+.hero{padding:65px 6%;background:linear-gradient(90deg,#101010,#222 65%,#111);min-height:260px}
+.hero h1{font-size:42px;margin:10px 0}
+.hero p{max-width:500px;color:#ccc;line-height:1.5}
+button{background:#e50914;color:white;border:0;padding:14px 24px;border-radius:5px;font-size:17px;cursor:pointer}
+button:focus,.movie:focus{outline:3px solid white;transform:scale(1.05)}
+section{padding:15px 5%}
+.movies{display:flex;gap:15px;overflow-x:auto;padding:12px 3px}
+.movie{min-width:150px;height:105px;background:#292929;border-radius:8px;display:flex;align-items:center;justify-content:center;text-align:center;font-weight:bold;padding:10px;cursor:pointer}
+.movie:nth-child(2){background:#44302d}
+.movie:nth-child(3){background:#273c4c}
+.movie:nth-child(4){background:#463d28}
+.movie:nth-child(5){background:#38304a}
+#message{padding:15px;color:#ddd}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">VIYANFLIX</div>
+<nav>HOME　 MOVIES　 SERIES</nav>
+</header>
+
+<div class="hero">
+<h1>Unlimited Entertainment</h1>
+<p>Discover movies, explore stories and enjoy your favourite entertainment.</p>
+<button onclick="showMessage('Welcome to ViyanFlix!')">Explore Now</button>
+</div>
+
+<section>
+<h2>Popular Movies</h2>
+<div class="movies">
+<div class="movie" tabindex="0" onclick="showMessage('Movie 1 selected')">Movie 1</div>
+<div class="movie" tabindex="0" onclick="showMessage('Movie 2 selected')">Movie 2</div>
+<div class="movie" tabindex="0" onclick="showMessage('Movie 3 selected')">Movie 3</div>
+<div class="movie" tabindex="0" onclick="showMessage('Movie 4 selected')">Movie 4</div>
+<div class="movie" tabindex="0" onclick="showMessage('Movie 5 selected')">Movie 5</div>
+</div>
+</section>
+
+<section>
+<h2>Continue Watching</h2>
+<div class="movies">
+<div class="movie" tabindex="0" onclick="showMessage('Show 1 selected')">Show 1</div>
+<div class="movie" tabindex="0" onclick="showMessage('Show 2 selected')">Show 2</div>
+<div class="movie" tabindex="0" onclick="showMessage('Show 3 selected')">Show 3</div>
+</div>
+</section>
+
+<div id="message">Welcome to ViyanFlix.</div>
+
+<script>
+function showMessage(text){
+ document.getElementById('message').textContent=text;
+}
+</script>
+</body>
+</html>
